@@ -98,8 +98,9 @@ def clear_logs():
 #API_URL = "https://api.numlookupapi.com/v1/validate/"
 #API_URL = "http://markplace.site//api.php"
 #API_KEY = "demo"
-API_KEY = "vishal-demo"
-API_URL = "https://api.soumyadipghosh.me/api/search"
+API_KEY = 'ANISH-EXPLOITS'
+API_URL = 'https://vectraenexploits.onlinee.bond/osint/api.php'
+
 
 
 
